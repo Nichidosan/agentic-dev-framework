@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m pytest:*)",
+      "Bash(pytest:*)",
+      "Bash(python3 scripts/rice.py:*)",
+      "Bash(qwen -p:*)",
+      "Bash(curl -s http://127.0.0.1:8080/:*)"
+    ],
+    "deny": [
+      "Read(./.claude/private-terms.txt)",
+      "Read(./config/local-model.env)",
+      "Bash(git push:*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash",
+        "hooks": [
+          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/privacy_guard.py\"" }
+        ]
+      }
+    ]
+  }
+}
