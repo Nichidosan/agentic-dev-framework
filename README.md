@@ -23,13 +23,13 @@ Every change runs the same loop. Claude proposes which steps a change needs, and
 | 7. Merge | Pull request merged; nothing is pushed without approval | Yes |
 | 8. Learn | Task log updated; the RICE backlog is re-scored | |
 
-Full description, with what counts as agentic development: [docs/flow.md](docs/flow.md). How it was checked against Anthropic's AI-native SDLC and AWS AI-DLC, practice by practice, and what it does not cover yet: [docs/reference-comparison.md](docs/reference-comparison.md).
+Full description, with what counts as agentic development: [docs/flow.md](docs/flow.md). How it was checked against Anthropic's AI-native SDLC and AWS AI-DLC, practice by practice, and what it does not cover yet: [docs/reference-comparison.md](docs/reference-comparison.md). DORA metrics, and how the flow supports the EU Digital Operational Resilience Act for banking projects: [docs/dora.md](docs/dora.md).
 
 ## What is in the repo
 
 | Path | Purpose |
 |---|---|
-| `templates/` | `CLAUDE.md`, `REVIEW.md`, `intent.md`, `spec.md`, `plan.md`, `CONTEXT.md`, `BACKLOG.md`, `ARCHIVE.md` to copy into a project |
+| `templates/` | `CLAUDE.md`, `REVIEW.md`, `intent.md`, `spec.md`, `plan.md`, `CONTEXT.md`, `BACKLOG.md`, `ARCHIVE.md`, `TASK-LOG.md` to copy into a project |
 | `.claude/settings.json` | Wires the privacy hook and sets permissions |
 | `.claude/hooks/privacy_guard.py` | PreToolUse hook: blocks writes, edits and commands that contain a term from the project's own, uncommitted `.claude/private-terms.txt` |
 | `.claude/skills/` | `backlog-rice`, `delegate-local`, `local-model-ops`, `publish-runs` |

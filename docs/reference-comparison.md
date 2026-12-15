@@ -24,12 +24,12 @@ All three were read on 14 Dec 2026.
 | Enforcement | Skills, `CLAUDE.md`, standard hooks | Skills are advisory; pair each policy with a hook; keep `CLAUDE.md` under a page | Rules and steering files | Gap: data rules rested on a skill | `.claude/hooks/privacy_guard.py`, a PreToolUse hook that blocks private terms |
 | CI and deploy | None | Headless runs in CI; a release manager authorises production | Infrastructure as code and deployments in Operations | Gap: no CI | CI runs the tests on every push and pull request. Deploy is project-specific and not in this repo |
 | Maintain | None | Monitoring finds a problem; Claude writes it back as a new `intent.md` | Operations carries the context forward | Gap: no learn step | Step 8: the task log and the backlog are renewed after every change |
-| Metrics | Delegation log, exam score | First-pass success, change failure rate, DORA measures, review time | Not stated | Partly | The task log records first-pass success and review minutes |
+| Metrics | Delegation log, exam score | First-pass success, change failure rate, DORA metrics, review time | Not stated | Gap, now closed | The task log records the four DORA metrics' fields, first-pass success and review minutes ([dora.md](dora.md)) |
 | Local models | A local worker for routine tasks, a fallback model | Not covered | Not covered | Beyond both | `delegate-local`, `local-model-ops`, `local-worker` agent; another agent always reviews local output |
 
 ## What this framework does not cover yet
 
 - **Deploy and operations.** Neither a release process nor monitoring is in the templates. Projects add their own, and findings from them enter at step 8.
-- **DORA measures.** Change failure rate and lead time are not logged yet. Only first-pass success and review minutes are.
+- **EU DORA compliance.** [dora.md](dora.md) maps the framework to the Digital Operational Resilience Act. It supports change management, development and the audit trail; incident handling, resilience testing and the register of ICT third-party providers stay with the financial entity.
 - **Mob sessions.** AI-DLC's Mob Elaboration and Mob Construction assume a team in the room. This framework is written for one owner with agents; a team would run steps 1 to 3 together.
 - **Use on a real project.** The flow has not yet run end to end. Results will be added as it does.
