@@ -21,7 +21,7 @@ Every change runs the same loop. Claude proposes which steps a change needs, and
 | 7. Merge | Pull request merged; nothing is pushed without approval | Yes |
 | 8. Learn | Task log updated; the RICE backlog is re-scored | |
 
-Full description, with what counts as agentic development: [docs/flow.md](docs/flow.md).
+Full description, with what counts as agentic development: [docs/flow.md](docs/flow.md). How it was checked against Anthropic's AI-native SDLC and AWS AI-DLC, practice by practice, and what it does not cover yet: [docs/reference-comparison.md](docs/reference-comparison.md).
 
 ## What is in the repo
 
