@@ -46,7 +46,7 @@ Full description, with what counts as agentic development: [docs/flow.md](docs/f
 
 ## Built with
 
-[Claude Code](https://claude.com/claude-code) and [ECC](https://github.com/affaan-m/ECC) v2.2.3. The local worker setup is measured in [qwencoder-on-canonical-inference-snaps](https://github.com/Nichidosan/qwencoder-on-canonical-inference-snaps).
+[Claude Code](https://claude.com/claude-code) and [ECC](https://github.com/affaan-m/ECC) v2.2.3. The local worker setup is measured in [Local LLM for Coding Testing Lab](https://github.com/Nichidosan/local-llm-for-coding-testing-lab).
 
 ## References
 
