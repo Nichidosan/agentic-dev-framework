@@ -1,0 +1,77 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}body{margin:0;background:#f8f8f7;font-family:Inter,"Helvetica Neue",Arial,sans-serif;color:#1d1d1b}
+#c{width:2240px;padding:36px 40px 40px}
+h1{font-size:34px;margin:0 0 6px}.sub{color:#5f5f5a;font-size:18px;margin-bottom:22px}
+.lane{background:#fff;border:1.5px solid #e3e3df;border-radius:16px;padding:18px 22px 20px;margin-bottom:18px;position:relative}
+.lt{font-size:16px;font-weight:700;letter-spacing:.08em;color:#6b6b66;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(8,1fr);column-gap:34px}
+.card{border-radius:12px;padding:12px 14px 12px;border:2px solid;position:relative;font-size:15.5px;line-height:1.38}
+.card b.t{display:block;font-size:19px;margin-bottom:6px}
+.k{font-family:"JetBrains Mono",Menlo,monospace;font-size:13.5px;background:rgba(0,0,0,.05);border-radius:5px;padding:1px 5px;display:inline-block;margin:2px 3px 2px 0}
+.lab{font-size:12.5px;font-weight:700;color:#77776f;letter-spacing:.06em;margin-top:7px;display:block}
+.spec{background:#fdfbe9;border-color:#e8d77a}.build{background:#fff5ee;border-color:#f0bf95}
+.gate{background:#eef3ff;border-color:#a9bdf0;text-align:center;font-size:15px;padding:10px}
+.gate b{display:block;font-size:17px}
+.arrow:after{content:"";position:absolute;right:-30px;top:50%;width:26px;height:2px;background:#4a4a46}
+.arrow:before{content:"";position:absolute;right:-31px;top:calc(50% - 6px);border:7px solid transparent;border-left:9px solid #4a4a46;border-right:0}
+.grp{font-size:16px;font-weight:700;color:#55554f;margin-bottom:8px}
+.down{position:absolute;left:50%;bottom:-28px;width:2px;height:26px;background:#3a62c9}
+.loop{margin-top:14px;border:2px dashed #b6b6ae;border-radius:10px;padding:8px 14px;font-size:15.5px;color:#4b4b46;text-align:center}
+.row2{display:grid;grid-template-columns:1.25fr 1.25fr 1fr;gap:20px;margin-top:16px}
+.box{border:1.5px solid #ddd;border-radius:12px;padding:12px 14px;font-size:15.5px;line-height:1.45;background:#fbfbfa}
+.box b.t{display:block;font-size:17.5px;margin-bottom:6px}
+.hook{background:#fdeeee;border-color:#ebb0b0}.skill{background:#edf7ef;border-color:#9fd2a9}
+.loc{display:grid;grid-template-columns:1.1fr 1.3fr 1.1fr 1.2fr;gap:30px}
+.w{background:#f1eefb;border:2px solid #c5b8ef;border-radius:12px;padding:12px 14px;font-size:15.5px;line-height:1.45}
+.w b.t{display:block;font-size:18px;margin-bottom:6px}.fb{background:#f2f2f1;border-color:#cfcfcb}
+.size{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:12px}
+.size div{border:1.5px solid #e0e0dc;border-radius:10px;padding:8px 12px;font-size:15px;background:#fafaf8}
+.art{display:flex;flex-wrap:wrap;gap:10px}.art span{border:1.5px solid #cfcfca;border-radius:8px;padding:6px 10px;font-family:Menlo,monospace;font-size:14px;background:#fff}
+.side{position:absolute;right:24px;top:16px;font-size:14px;color:#2d7a43;font-weight:600}
+</style></head><body><div id="c">
+<h1>Agentic development framework v0.1: detailed flow</h1>
+<div class="sub">Claude Code with ECC v2.2.3 orchestrates every step; a local Qwen4 model takes routine, checkable tasks. Eight steps, four owner gates, hooks that enforce. 15 Dec 2026.</div>
+
+<div class="lane"><div class="lt">OWNER · FOUR GATES, NOTHING MERGES OR IS PUSHED WITHOUT APPROVAL</div>
+<div class="grid">
+<div class="card gate"><b>Gate 1</b>approves intent.md<br>go / no-go</div>
+<div class="card gate"><b>Gate 2</b>approves spec.md<br>and acceptance criteria</div>
+<div class="card gate"><b>Gate 3</b>answers open questions,<br>approves plan.md and ADRs</div>
+<div></div><div></div><div></div>
+<div class="card gate"><b>Gate 4</b>approves the pull request<br>and every push</div>
+<div class="card gate" style="background:#f6f6f4;border-color:#d6d6d0"><b>Assisted work</b>tasks typed by hand into the local chat page, logged as assisted</div>
+</div></div>
+
+<div class="lane"><div class="lt">CLAUDE CODE + ECC v2.2.3 · ORCHESTRATOR</div>
+<div class="grid" style="margin-bottom:6px">
+<div class="grp" style="grid-column:1/4">SPECIFY · features and new projects</div>
+<div class="grp" style="grid-column:4/9">BUILD · every change</div></div>
+<div class="grid">
+<div class="card spec arrow"><b class="t">1 Intent</b><span class="k">product-lens</span><span class="lab">AGENT</span><span class="k">planner</span><span class="lab">OUTPUT</span>intent.md: problem, who gains, what success looks like</div>
+<div class="card spec arrow"><b class="t">2 Spec</b><span class="k">product-capability</span><span class="k">intent-driven-development</span><span class="k">context-and-decisions</span><span class="k">change-impact</span><span class="lab">AGENTS</span><span class="k">architect</span><span class="k">code-explorer</span><span class="lab">OUTPUT</span>spec.md with testable acceptance criteria; CONTEXT.md</div>
+<div class="card spec arrow"><b class="t">3 Plan</b>open questions first, then plan mode<br><span class="k">search-first</span><span class="k">architecture-decision-records</span><span class="lab">AGENTS</span><span class="k">planner</span><span class="k">architect</span><span class="lab">OUTPUT</span>plan.md; an ADR per hard-to-reverse choice</div>
+<div class="card build arrow"><b class="t">4 Build</b>evals first, then tests first, then code<br><span class="k">eval-harness</span><span class="k">tdd-workflow</span><span class="lab">LOCAL WORKER</span>routine, checkable tasks via <span class="k">delegate-local</span><span class="lab">OUTPUT</span>code and tests</div>
+<div class="card build arrow"><b class="t">5 Verify</b><span class="k">verification-loop</span><br>tests, evals, lint, types, security<span class="lab">CI</span>GitHub Actions repeats the tests on every push and pull request<span class="lab">OUTPUT</span>verify report</div>
+<div class="card build arrow"><b class="t">6 Review</b>against REVIEW.md<span class="lab">AGENTS</span><span class="k">python-reviewer</span><span class="k">security-reviewer</span><span class="k">rag-pipeline-reviewer</span><br>the author never approves its own work; local output is always reviewed by another agent</div>
+<div class="card build arrow"><b class="t">7 Merge</b>pull request with the verify report and review notes<span class="lab">GATE</span>owner approves (gate 4)<span class="lab">SETTINGS</span><span class="k">git push</span> denied to agents</div>
+<div class="card build"><b class="t">8 Learn</b><span class="k">backlog-rice</span><br>task log: first-pass success, review minutes, local or cloud<span class="lab">OUTPUT</span>RICE backlog re-scored; done tasks to the archive</div>
+</div>
+<div class="loop">↺ Learn feeds the next Intent: findings, failed checks and new ideas become backlog tasks, scored by Reach × Impact × Confidence ÷ Effort, and the highest score starts the next loop</div>
+<div class="size"><div><b>Typo, config, one line</b> · steps 3 (short plan), 4, 5, 7</div><div><b>Bug fix</b> · steps 3 to 8</div><div><b>Feature</b> · steps 1 to 8</div><div><b>New project</b> · 1 to 8, plus a first ADR set and CONTEXT.md</div></div>
+<div class="row2">
+<div class="box hook"><b class="t">Hooks enforce</b><span class="k">privacy_guard.py</span> PreToolUse: blocks any write, edit or command containing a term from the uncommitted <span class="k">.claude/private-terms.txt</span><br>ECC hooks: <span class="k">config-protection</span><span class="k">governance-capture</span><span class="k">format-typecheck</span><span class="k">cost-tracker</span></div>
+<div class="box skill"><b class="t">Project skills and agent advise</b><span class="k">backlog-rice</span> score, sort and archive tasks · <span class="k">delegate-local</span> hand a scoped task to the local worker · <span class="k">local-model-ops</span> start, check and stop the local server · <span class="k">publish-runs</span> scan and publish results<br>Agent: <span class="k">local-worker</span> only delegates, never reviews</div>
+<div class="box"><b class="t">Rules files</b><span class="k">CLAUDE.md</span> under a page · <span class="k">REVIEW.md</span> review checklist · <span class="k">settings.json</span> allows tests and the local endpoint, denies <span class="k">git push</span> and reading private terms</div>
+</div></div>
+
+<div class="lane"><div class="lt">DEVELOPER MAC · LOCAL, NO OUTBOUND NETWORK</div><div class="side">step 4 → delegate-local · diff back → step 5</div>
+<div class="loc">
+<div class="w"><b class="t">Qwen Code · worker</b>takes one scoped task from the local-worker agent<br>edits files, runs the tests<br>reasoning off for routine work<br>returns a diff for step 5</div>
+<div class="w"><b class="t">llama-server · 127.0.0.1:8080</b>Qwen4-35B-A3B, Unsloth UD-Q4_K_XL GGUF, llama.cpp build 12977 on Metal<br>n-gram table on the SSD · OpenAI-compatible API<br><b>Measured 14 Dec:</b> standards 30/30, HumanEval/0–19 98/100, 30–31 tok/s, about 27.5 GB</div>
+<div class="w fb"><b class="t">Fallback · Qwen3-Coder-30B</b>Canonical inference snap in the Ubuntu VM, CPU<br><b>Measured 2–3 Dec:</b> 29/30, HumanEval 100/100, 21.5 tok/s<br>second opinion, not run at the same time</div>
+<div class="w fb"><b class="t">Grading stays isolated</b>model code runs only in the Ubuntu VM under a 2 GB limit; the VM reaches the server on its own localhost</div>
+</div></div>
+
+<div class="lane"><div class="lt">ARTIFACTS COMMITTED TO GIT · THE AUDIT TRAIL</div>
+<div class="art"><span>intent.md</span><span>spec.md</span><span>CONTEXT.md</span><span>plan.md</span><span>docs/adr/</span><span>code + tests</span><span>verify report</span><span>review notes</span><span>BACKLOG.md</span><span>ARCHIVE.md</span><span>task log</span></div></div>
+</div></body></html>

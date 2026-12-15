@@ -6,7 +6,9 @@ A working method for building software with Claude Code as the orchestrator and 
 
 ## The flow
 
-![Each change runs a loop with four owner gates](docs/flow.png)
+![Detailed flow: eight steps, four owner gates, the ECC v2.2.3 skills and agents at each step, the hooks that enforce, and the local Qwen4 worker](docs/flow.png)
+
+The diagram's source is [docs/flow-source.html](docs/flow-source.html).
 
 Every change runs the same loop. Claude proposes which steps a change needs, and the owner approves that before work starts. Small fixes start at Plan.
 
